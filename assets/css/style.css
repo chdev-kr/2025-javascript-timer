@@ -1,0 +1,152 @@
+/* 전체 페이지 스타일 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(120deg, #f0f4ff 0%, #a5b6ee 100%);
+  min-height: 100vh;
+  font-family: "Pretendard", -apple-system, system-ui, sans-serif;
+  font-weight: 700;
+  color: #333;
+}
+.a11y-hidden {
+  clip: rect(1px, 1px, 1px, 1px);
+  clip-path: inset(50%);
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+}
+
+.header {
+  text-align: center;
+}
+
+.logo {
+  width: 244px;
+  height: 48px;
+  margin-top: 72px;
+  margin-bottom: 60px;
+}
+/* 컨테이너 */
+.timer-container {
+  max-width: 400px;
+  height: 360px;
+  margin: 0 auto;
+  padding: 48px 58px 40px;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(144.07deg, #5572bb 2.13%, #374b7c 102.97%);
+  border-radius: 20px;
+  box-shadow: 20px 20px 60px 10px rgba(55, 75, 124, 0.4);
+}
+
+.title {
+  font-size: 24px;
+  color: white;
+}
+.line {
+  display: block;
+  margin-top: 23px;
+  margin-bottom: 32px;
+}
+
+.dot {
+  display: block;
+  width: 6px;
+  height: 26px;
+}
+/* 헤더 */
+
+.logo {
+  width: 244px;
+  height: 48px;
+}
+
+/* 타이머 컨테이너 */
+.timer-container {
+  text-align: center;
+  width: 100%;
+}
+
+/* 타이머 입력 필드 */
+.timer-inputs {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center; /* 세로 중앙 정렬 */
+  font-size: 40px;
+  color: white;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.input-group label {
+  font-size: 12px;
+  color: #a5b6ee;
+}
+
+.input-group input {
+  width: 80px;
+  height: 80px;
+  border: 1px solid #354971;
+  border-radius: 1px;
+  background: linear-gradient(314.28deg, #304577 0%, #4c65a0 83%);
+  color: white;
+  text-align: center;
+  font-size: 40px;
+  font-family: "Pretendard", -apple-system, system-ui, sans-serif;
+  font-weight: 700;
+  line-height: 1;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.timer-controls {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.btn-image {
+  width: 112px;
+  margin-top: 40px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+footer {
+  font-size: 14px;
+  color: #8596bf;
+  font-weight: 400;
+  display: block;
+  text-align: center;
+  margin-top: 60px;
+}
+
+/* 숫자 입력의 스핀 버튼 제거 (WebKit 계열: Chrome, Safari, Edge) */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* 숫자 입력의 스핀 버튼 제거 (Firefox) */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
